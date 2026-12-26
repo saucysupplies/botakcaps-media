@@ -1,651 +1,667 @@
 1
-00:00:00,500 --> 00:00:01,268
+00:00:00,350 --> 00:00:00,940
 Okay.
 
 2
-00:00:01,588 --> 00:00:02,591
+00:00:00,960 --> 00:00:01,620
 Lance Stroll.
 
 3
-00:00:02,911 --> 00:00:04,383
+00:00:01,640 --> 00:00:03,340
 2026.
 
 4
-00:00:04,703 --> 00:00:07,391
+00:00:03,360 --> 00:00:05,580
 I watched his whole season so you don't have to.
 
 5
-00:00:07,711 --> 00:00:08,671
+00:00:05,600 --> 00:00:06,300
 And honestly?
 
 6
-00:00:08,991 --> 00:00:10,356
+00:00:06,320 --> 00:00:08,053
 I need to talk about it.
 
 7
-00:00:12,076 --> 00:00:13,377
+00:00:08,973 --> 00:00:10,083
 Twenty-three races.
 
 8
-00:00:13,697 --> 00:00:16,833
+00:00:10,103 --> 00:00:13,203
 A reported twelve million US dollars in salary.
 
 9
-00:00:17,153 --> 00:00:19,777
+00:00:13,223 --> 00:00:15,950
 And at the end of it all, his points total was...
 
 10
-00:00:21,497 --> 00:00:22,244
+00:00:16,870 --> 00:00:17,280
 Zero.
 
 11
-00:00:22,564 --> 00:00:23,375
+00:00:17,300 --> 00:00:17,600
 Not one.
 
 12
-00:00:23,695 --> 00:00:25,871
+00:00:17,620 --> 00:00:19,520
 Not even the cheeky tenth place point.
 
 13
-00:00:26,191 --> 00:00:26,937
+00:00:19,540 --> 00:00:20,391
 Zero.
 
 14
-00:00:28,657 --> 00:00:29,895
+00:00:21,311 --> 00:00:22,321
 So let's do the maths.
 
 15
-00:00:30,215 --> 00:00:33,393
+00:00:22,341 --> 00:00:25,641
 Twelve million dollars, divided by zero points.
 
 16
-00:00:33,713 --> 00:00:36,081
+00:00:25,661 --> 00:00:27,641
 You can't even work out his cost per point.
 
 17
-00:00:36,401 --> 00:00:38,108
+00:00:27,661 --> 00:00:29,910
 There's nothing to divide by.
 
 18
-00:00:39,828 --> 00:00:45,332
-Meanwhile, the world champion, Kimi Antonelli, reportedly earns about two million.
+00:00:30,830 --> 00:00:34,100
+Meanwhile, the world champion, Kimi Antonelli, reportedly has a
 
 19
-00:00:45,652 --> 00:00:48,233
-He scored four hundred and forty-two points.
+00:00:34,120 --> 00:00:36,240
+base salary of about five million.
 
 20
-00:00:48,553 --> 00:00:51,092
-That's a champion for one sixth of the price.
+00:00:36,260 --> 00:00:37,960
+Less than half of Lance's.
 
 21
-00:00:52,812 --> 00:00:53,964
-And it gets worse.
+00:00:37,980 --> 00:00:40,180
+Then he scored four hundred and forty-two points, and
 
 22
-00:00:54,284 --> 00:00:59,767
-Take five young drivers: Antonelli, Hadjar, Lawson, Lindblad and Colapinto.
+00:00:40,200 --> 00:00:42,880
+the bonuses took him to about twenty-nine million.
 
 23
-00:01:00,087 --> 00:01:02,561
-All five together cost around nine million.
+00:00:42,900 --> 00:00:44,300
+That's how it normally works.
 
 24
-00:01:02,881 --> 00:01:04,097
-Less than one Lance.
+00:00:44,320 --> 00:00:46,234
+You score points, you get paid.
 
 25
-00:01:04,417 --> 00:01:08,471
-Those five scored seven hundred and thirty-six points between them.
+00:00:47,154 --> 00:00:48,024
+And it gets worse.
 
 26
-00:01:08,791 --> 00:01:10,135
-Lance scored zero.
+00:00:48,044 --> 00:00:51,464
+Take three young drivers: Hadjar, Lawson and Lindblad.
 
 27
-00:01:10,455 --> 00:01:13,079
-Five drivers, for less than the price of one.
+00:00:51,484 --> 00:00:54,764
+All three together reportedly cost around nine million, at most.
 
 28
-00:01:14,799 --> 00:01:15,908
-Okay, okay.
+00:00:54,784 --> 00:00:55,724
+Less than one Lance.
 
 29
-00:01:16,228 --> 00:01:17,145
-In fairness.
+00:00:55,744 --> 00:00:59,124
+Those three scored two hundred and fifty-nine points between them.
 
 30
-00:01:17,465 --> 00:01:18,724
-The car was terrible.
+00:00:59,144 --> 00:01:00,064
+Lance scored zero.
 
 31
-00:01:19,044 --> 00:01:20,452
-Like, properly terrible.
+00:01:00,084 --> 00:01:02,750
+Three drivers, for less than the price of one.
 
 32
-00:01:20,772 --> 00:01:24,354
-Aston Martin switched to Honda engines this year, and
+00:01:03,670 --> 00:01:04,660
+Okay, okay.
 
 33
-00:01:24,354 --> 00:01:28,004
-before the season even started, the engine was shaking
+00:01:04,680 --> 00:01:05,480
+In fairness.
 
 34
-00:01:28,004 --> 00:01:31,114
-so hard that Adrian Newey, the most famous car
+00:01:05,500 --> 00:01:06,620
+The car was terrible.
 
 35
-00:01:31,114 --> 00:01:34,020
-designer in F1, said bits were falling off.
+00:01:06,640 --> 00:01:08,320
+Like, properly terrible.
 
 36
-00:01:34,340 --> 00:01:35,151
-The mirrors.
+00:01:08,340 --> 00:01:10,440
+Aston Martin switched to Honda engines this year, and
 
 37
-00:01:35,471 --> 00:01:36,473
-The tail lights.
+00:01:10,460 --> 00:01:12,760
+before the season even started, the engine was shaking
 
 38
-00:01:38,193 --> 00:01:41,415
-Newey said the drivers could get nerve damage in their hands.
+00:01:12,780 --> 00:01:15,500
+so hard that Adrian Newey, the most famous car
 
 39
-00:01:41,735 --> 00:01:45,084
-Fernando could manage about twenty-five laps in a row.
+00:01:15,520 --> 00:01:18,340
+designer in F1, said bits were falling off.
 
 40
-00:01:45,404 --> 00:01:46,727
-Lance, about fifteen.
+00:01:18,360 --> 00:01:19,020
+The mirrors.
 
 41
-00:01:48,447 --> 00:01:49,492
-And Lance knew.
+00:01:19,040 --> 00:01:20,290
+The tail lights.
 
 42
-00:01:49,812 --> 00:01:53,929
-After the second race, he basically told everyone to start praying.
+00:01:21,210 --> 00:01:24,420
+Newey said the drivers could get nerve damage in their hands.
 
 43
-00:01:54,249 --> 00:01:57,055
-His words: "Unless they can find some magic in
+00:01:24,440 --> 00:01:27,680
+Fernando could manage about twenty-five laps in a row.
 
 44
-00:01:57,055 --> 00:01:58,153
-the next ten days.
+00:01:27,700 --> 00:01:29,595
+Lance, about fifteen.
 
 45
-00:01:58,473 --> 00:01:59,113
-Pray.
+00:01:30,515 --> 00:01:31,425
+And Lance knew.
 
 46
-00:01:59,433 --> 00:02:01,353
-Pray with me." He wasn't joking.
+00:01:31,445 --> 00:01:34,925
+After the second race, he basically told everyone to start praying.
 
 47
-00:02:01,673 --> 00:02:02,804
-It didn't get better.
+00:01:34,945 --> 00:01:37,265
+His words: "Unless they can find some magic in
 
 48
-00:02:04,524 --> 00:02:06,081
-So here's his whole season.
+00:01:37,285 --> 00:01:38,665
+the next ten days.
 
 49
-00:02:06,401 --> 00:02:07,575
-Green, he finished.
+00:01:38,685 --> 00:01:39,025
+Pray.
 
 50
-00:02:07,895 --> 00:02:08,919
-Red, he didn't.
+00:01:39,045 --> 00:01:40,825
+Pray with me." He wasn't joking.
 
 51
-00:02:09,239 --> 00:02:10,455
-That's a lot of red.
+00:01:40,845 --> 00:01:42,719
+It didn't get better.
 
 52
-00:02:12,175 --> 00:02:14,201
-He retired from fourteen races.
+00:01:43,639 --> 00:01:44,769
+So here's his whole season.
 
 53
-00:02:14,521 --> 00:02:18,084
-That ties the all-time F1 record for a single season.
+00:01:44,789 --> 00:01:45,929
+Green, he finished.
 
 54
-00:02:18,404 --> 00:02:21,231
-And in Australia he was still driving but so
+00:01:45,949 --> 00:01:46,929
+Red, he didn't.
 
 55
-00:02:21,231 --> 00:02:23,673
-far behind he didn't even get counted.
+00:01:46,949 --> 00:01:48,270
+That's a lot of red.
 
 56
-00:02:23,993 --> 00:02:26,425
-So that's fifteen races without a result.
+00:01:49,190 --> 00:01:51,340
+He retired from fourteen races.
 
 57
-00:02:26,745 --> 00:02:29,625
-According to RaceFans, that's a brand new record.
+00:01:51,360 --> 00:01:54,800
+That ties the all-time F1 record for a single season.
 
 58
-00:02:31,345 --> 00:02:33,542
-Now, to be fair to the guy, only one
+00:01:54,820 --> 00:01:57,040
+And in Australia he was still driving but so
 
 59
-00:02:33,542 --> 00:02:34,823
-of those was a crash.
+00:01:57,060 --> 00:01:59,460
+far behind he didn't even get counted.
 
 60
-00:02:35,143 --> 00:02:37,063
-One was a back injury in Qatar.
+00:01:59,480 --> 00:02:01,580
+So that's fifteen races without a result.
 
 61
-00:02:37,383 --> 00:02:38,407
-The other twelve?
+00:02:01,600 --> 00:02:04,679
+According to RaceFans, that's a brand new record.
 
 62
-00:02:38,727 --> 00:02:39,964
-The car just broke.
+00:02:05,599 --> 00:02:07,489
+Now, to be fair to the guy, only one
 
 63
-00:02:40,284 --> 00:02:42,119
-Batteries, gearboxes, brakes.
+00:02:07,509 --> 00:02:09,009
+of those was a crash.
 
 64
-00:02:42,439 --> 00:02:44,636
-Most of this is on Honda, not Lance.
+00:02:09,029 --> 00:02:10,989
+One was a back injury in Qatar.
 
 65
-00:02:46,356 --> 00:02:46,953
-But.
+00:02:11,009 --> 00:02:11,889
+The other twelve?
 
 66
-00:02:47,273 --> 00:02:48,383
-And it's a big but.
+00:02:11,909 --> 00:02:13,289
+The car just broke.
 
 67
-00:02:48,703 --> 00:02:51,561
-Fernando Alonso drove the exact same car.
+00:02:13,309 --> 00:02:14,709
+Batteries, gearboxes, brakes.
 
 68
-00:02:51,881 --> 00:02:55,444
-And Fernando out-qualified Lance nineteen times to two.
+00:02:14,729 --> 00:02:17,526
+Most of this is on Honda, not Lance.
 
 69
-00:02:55,764 --> 00:02:58,952
-And every point Aston Martin scored all year, all
+00:02:18,446 --> 00:02:18,756
+But.
 
 70
-00:02:58,952 --> 00:03:00,969
-seven of them, were Fernando's.
+00:02:18,776 --> 00:02:19,836
+And it's a big but.
 
 71
-00:03:02,689 --> 00:03:04,439
-And Fernando hated that car.
+00:02:19,856 --> 00:02:22,876
+Fernando Alonso drove the exact same car.
 
 72
-00:03:04,759 --> 00:03:07,148
-He called it the toughest season of his career.
+00:02:22,896 --> 00:02:26,276
+And Fernando out-qualified Lance nineteen times to two.
 
 73
-00:03:07,468 --> 00:03:10,553
-He said even the Minardi he drove back in
+00:02:26,296 --> 00:02:29,056
+And every point Aston Martin scored all year, all
 
 74
-00:03:10,553 --> 00:03:13,036
-2001 was faster on the straights.
+00:02:29,076 --> 00:02:31,418
+seven of them, were Fernando's.
 
 75
-00:03:13,356 --> 00:03:15,845
-When the season ended, he said he was glad
+00:02:32,338 --> 00:02:34,108
+And Fernando hated that car.
 
 76
-00:03:15,845 --> 00:03:17,089
-to say goodbye to it.
+00:02:34,128 --> 00:02:36,588
+He called it the toughest season of his career.
 
 77
-00:03:17,409 --> 00:03:19,671
-And he still beat Lance nineteen to two.
+00:02:36,608 --> 00:02:38,588
+He said even the Minardi he drove back in
 
 78
-00:03:21,391 --> 00:03:22,649
-Alright, the highlights.
+00:02:38,608 --> 00:02:41,628
+2001 was faster on the straights.
 
 79
-00:03:22,969 --> 00:03:24,079
-Because there were some.
+00:02:41,648 --> 00:02:43,288
+When the season ended, he said he was glad
 
 80
-00:03:24,399 --> 00:03:25,103
-Kind of.
+00:02:43,308 --> 00:02:44,688
+to say goodbye to it.
 
 81
-00:03:25,423 --> 00:03:27,279
-His best result of the whole year?
+00:02:44,708 --> 00:02:47,251
+And he still beat Lance nineteen to two.
 
 82
-00:03:27,599 --> 00:03:28,281
-Twelfth.
+00:02:48,171 --> 00:02:49,241
+Alright, the highlights.
 
 83
-00:03:28,601 --> 00:03:29,455
-At Sepang.
+00:02:49,261 --> 00:02:50,281
+Because there were some.
 
 84
-00:03:29,775 --> 00:03:30,927
-Yeah, our Sepang.
+00:02:50,301 --> 00:02:50,781
+Kind of.
 
 85
-00:03:31,247 --> 00:03:34,154
-The Bahrain Grand Prix ended up being held in
+00:02:50,801 --> 00:02:52,671
+His best result of the whole year?
 
 86
-00:03:34,154 --> 00:03:37,449
-Malaysia in October, and that's where Lance had his
+00:02:52,691 --> 00:02:53,101
+Twelfth.
 
 87
-00:03:37,449 --> 00:03:38,031
-best day.
+00:02:53,121 --> 00:02:54,241
+At Sepang.
 
 88
-00:03:39,751 --> 00:03:40,860
-Then there's this.
+00:02:54,261 --> 00:02:55,481
+Yeah, our Sepang.
 
 89
-00:03:41,180 --> 00:03:44,358
-According to The Race, Lance spent one single lap
+00:02:55,501 --> 00:02:57,581
+The Bahrain Grand Prix ended up being held in
 
 90
-00:03:44,358 --> 00:03:46,044
-in the top ten all season.
+00:02:57,601 --> 00:02:59,841
+Malaysia in October, and that's where Lance had his
 
 91
-00:03:46,364 --> 00:03:47,175
-One lap.
+00:02:59,861 --> 00:03:01,207
+best day.
 
 92
-00:03:47,495 --> 00:03:49,948
-And even that was because of a timing glitch.
+00:03:02,127 --> 00:03:02,937
+Then there's this.
 
 93
-00:03:51,668 --> 00:03:52,393
-Qatar.
+00:03:02,957 --> 00:03:05,517
+According to The Race, Lance spent one single lap
 
 94
-00:03:52,713 --> 00:03:53,567
-Pit stop.
+00:03:05,537 --> 00:03:07,237
+in the top ten all season.
 
 95
-00:03:53,887 --> 00:03:56,725
-The wheel gun breaks, the crew switch to manual,
+00:03:07,257 --> 00:03:08,057
+One lap.
 
 96
-00:03:56,725 --> 00:03:59,444
-and Lance drives off with the jack still stuck
+00:03:08,077 --> 00:03:10,918
+And even that was because of a timing glitch.
 
 97
-00:03:59,444 --> 00:04:00,095
-to the car.
+00:03:11,838 --> 00:03:12,255
+Qatar.
 
 98
-00:04:00,415 --> 00:04:01,951
-He made it about one metre.
+00:03:12,275 --> 00:03:13,128
+Pit stop.
 
 99
-00:04:02,271 --> 00:04:04,703
-The team got fined thirty thousand euros.
+00:03:13,148 --> 00:03:15,168
+The wheel gun breaks, the crew switch to manual,
 
 100
-00:04:06,423 --> 00:04:07,297
-Monaco.
+00:03:15,188 --> 00:03:17,588
+and Lance drives off with the jack still stuck
 
 101
-00:04:07,617 --> 00:04:09,175
-His only crash of the year.
+00:03:17,608 --> 00:03:18,628
+to the car.
 
 102
-00:04:09,495 --> 00:04:10,860
-And his explanation?
+00:03:18,648 --> 00:03:20,048
+He made it about one metre.
 
 103
-00:04:11,180 --> 00:04:13,911
-The engine was, quote, pushing me into the wall.
+00:03:20,068 --> 00:03:22,997
+The team got fined thirty thousand euros.
 
 104
-00:04:14,231 --> 00:04:16,001
-Honestly, with that car, maybe.
+00:03:23,917 --> 00:03:24,527
+Monaco.
 
 105
-00:04:17,721 --> 00:04:19,279
-And Abu Dhabi practice.
+00:03:24,547 --> 00:03:25,847
+His only crash of the year.
 
 106
-00:04:19,599 --> 00:04:23,432
-Lance gets annoyed, slaps his steering wheel, and accidentally
+00:03:25,867 --> 00:03:27,347
+And his explanation?
 
 107
-00:04:23,432 --> 00:04:25,657
-turns on the pit lane speed limiter.
+00:03:27,367 --> 00:03:29,927
+The engine was, quote, pushing me into the wall.
 
 108
-00:04:25,977 --> 00:04:27,215
-In the middle of the track.
+00:03:29,947 --> 00:03:32,366
+Honestly, with that car, maybe.
 
 109
-00:04:27,535 --> 00:04:30,729
-Oscar Piastri, right behind him, has to go onto
+00:03:33,286 --> 00:03:34,976
+And Abu Dhabi practice.
 
 110
-00:04:30,729 --> 00:04:32,292
-the grass to avoid him.
+00:03:34,996 --> 00:03:37,916
+Lance gets annoyed, slaps his steering wheel, and accidentally
 
 111
-00:04:34,012 --> 00:04:34,780
-Okay.
+00:03:37,936 --> 00:03:40,596
+turns on the pit lane speed limiter.
 
 112
-00:04:35,100 --> 00:04:36,871
-Now the part that really got me.
+00:03:40,616 --> 00:03:41,776
+In the middle of the track.
 
 113
-00:04:37,191 --> 00:04:38,321
-End of September.
+00:03:41,796 --> 00:03:44,316
+Oscar Piastri, right behind him, has to go onto
 
 114
-00:04:38,641 --> 00:04:40,113
-Lance has zero points.
+00:03:44,336 --> 00:03:46,365
+the grass to avoid him.
 
 115
-00:04:40,433 --> 00:04:42,609
-Ten retirements from fifteen races.
+00:03:47,285 --> 00:03:47,775
+Okay.
 
 116
-00:04:42,929 --> 00:04:45,191
-And Aston Martin announces he's staying.
+00:03:47,795 --> 00:03:49,475
+Now the part that really got me.
 
 117
-00:04:45,511 --> 00:04:47,132
-On a long-term contract.
+00:03:49,495 --> 00:03:50,675
+End of September.
 
 118
-00:04:48,852 --> 00:04:52,406
-Around the same time, Esteban Ocon, who scored seven
+00:03:50,695 --> 00:03:51,945
+Lance has zero points.
 
 119
-00:04:52,406 --> 00:04:55,550
-points, the same as Fernando, lost his seat at
+00:03:51,965 --> 00:03:54,195
+Ten retirements from fifteen races.
 
 120
-00:04:55,550 --> 00:04:55,892
-Haas.
+00:03:54,215 --> 00:03:55,875
+And Aston Martin announces he's staying.
 
 121
-00:04:56,212 --> 00:04:57,684
-Lance's comment on that?
+00:03:55,895 --> 00:03:58,486
+On a long-term contract.
 
 122
-00:04:58,004 --> 00:04:59,647
-F1 is not always fair.
+00:03:59,406 --> 00:04:02,356
+Around the same time, Esteban Ocon, who scored seven
 
 123
-00:04:59,967 --> 00:05:00,969
-He's not wrong.
+00:04:02,376 --> 00:04:05,096
+points, the same as Fernando, lost his seat at
 
 124
-00:05:02,689 --> 00:05:04,353
-Now, you probably know why.
+00:04:05,116 --> 00:04:06,156
+Haas.
 
 125
-00:05:04,673 --> 00:05:07,191
-The team is owned by his dad, Lawrence Stroll.
+00:04:06,176 --> 00:04:07,296
+Lance's comment on that?
 
 126
-00:05:07,511 --> 00:05:09,516
-Has been since 2018.
+00:04:07,316 --> 00:04:08,956
+F1 is not always fair.
 
 127
-00:05:09,836 --> 00:05:12,737
-That's not a secret, and it's not against the rules.
+00:04:08,976 --> 00:04:10,415
+He's not wrong.
 
 128
-00:05:13,057 --> 00:05:16,449
-But it does mean Lance's performance review is done by...
+00:04:11,335 --> 00:04:12,745
+Now, you probably know why.
 
 129
-00:05:16,769 --> 00:05:17,409
-Dad.
+00:04:12,765 --> 00:04:15,145
+The team is owned by his dad, Lawrence Stroll.
 
 130
-00:05:19,129 --> 00:05:22,436
-Even Ryanair, the budget airline, joined in that day.
+00:04:15,165 --> 00:04:17,325
+Has been since 2018.
 
 131
-00:05:22,756 --> 00:05:27,684
-They posted: Lance Stroll and Ryanair passengers, both paying for their seats.
+00:04:17,345 --> 00:04:19,965
+That's not a secret, and it's not against the rules.
 
 132
-00:05:28,004 --> 00:05:29,305
-Their words, not mine.
+00:04:19,985 --> 00:04:22,425
+But it does mean Lance's performance review is done by...
 
 133
-00:05:31,025 --> 00:05:32,284
-And after the season?
+00:04:22,445 --> 00:04:24,137
+Dad.
 
 134
-00:05:32,604 --> 00:05:36,636
-Aston Martin put Lance in the post-season test in Abu Dhabi.
+00:04:25,057 --> 00:04:28,267
+Even Ryanair, the budget airline, joined in that day.
 
 135
-00:05:36,956 --> 00:05:37,831
-Last minute.
+00:04:28,287 --> 00:04:32,947
+They posted: Lance Stroll and Ryanair passengers, both paying for their seats.
 
 136
-00:05:38,151 --> 00:05:39,537
-In Fernando's car.
+00:04:32,967 --> 00:04:34,743
+Their words, not mine.
 
 137
-00:05:39,857 --> 00:05:41,116
-Forty-seven laps.
+00:04:35,663 --> 00:04:36,813
+And after the season?
 
 138
-00:05:41,436 --> 00:05:43,868
-And he said: there's always something to learn.
+00:04:36,833 --> 00:04:40,953
+Aston Martin put Lance in the post-season test in Abu Dhabi.
 
 139
-00:05:45,588 --> 00:05:46,911
-So, the bottom line.
+00:04:40,973 --> 00:04:41,613
+Last minute.
 
 140
-00:05:47,231 --> 00:05:48,575
-A huge new factory.
+00:04:41,633 --> 00:04:42,923
+In Fernando's car.
 
 141
-00:05:48,895 --> 00:05:50,111
-A new wind tunnel.
+00:04:42,943 --> 00:04:44,093
+Forty-seven laps.
 
 142
-00:05:50,431 --> 00:05:51,476
-Adrian Newey.
+00:04:44,113 --> 00:04:46,929
+And he said: there's always something to learn.
 
 143
-00:05:51,796 --> 00:05:52,521
-Honda.
+00:04:47,849 --> 00:04:49,039
+So, the bottom line.
 
 144
-00:05:52,841 --> 00:05:54,505
-And the result: seven points.
+00:04:49,059 --> 00:04:50,359
+A huge new factory.
 
 145
-00:05:54,825 --> 00:05:55,977
-All Fernando's.
+00:04:50,379 --> 00:04:51,466
+A new wind tunnel.
 
 146
-00:05:56,297 --> 00:05:59,199
-Back in May, Lance said the future is very bright.
+00:04:51,486 --> 00:04:52,679
+Adrian Newey.
 
 147
-00:05:59,519 --> 00:06:03,167
-Seven months later, the team finished second last out of eleven.
+00:04:52,699 --> 00:04:53,279
+Honda.
 
 148
-00:06:04,887 --> 00:06:06,060
-Was it all his fault?
+00:04:53,299 --> 00:04:55,019
+And the result: seven points.
 
 149
-00:06:06,380 --> 00:06:06,999
-No.
+00:04:55,039 --> 00:04:56,239
+All Fernando's.
 
 150
-00:06:07,319 --> 00:06:09,303
-That car broke down twelve times.
+00:04:56,259 --> 00:04:58,759
+Back in May, Lance said the future is very bright.
 
 151
-00:06:09,623 --> 00:06:12,161
-But twelve million dollars for zero points?
+00:04:58,779 --> 00:05:02,314
+Seven months later, the team finished second last out of eleven.
 
 152
-00:06:12,481 --> 00:06:13,655
-I'm sorry, Lance.
+00:05:03,234 --> 00:05:04,164
+Was it all his fault?
 
 153
-00:06:13,975 --> 00:06:15,191
-I can't defend that.
+00:05:04,184 --> 00:05:04,664
+No.
 
 154
-00:06:15,511 --> 00:06:16,940
-Will he be back next year?
+00:05:04,684 --> 00:05:06,564
+That car broke down twelve times.
 
 155
-00:06:17,260 --> 00:06:17,857
-Yes.
+00:05:06,584 --> 00:05:09,024
+But twelve million dollars for zero points?
 
 156
-00:06:18,177 --> 00:06:19,308
-He's already signed.
+00:05:09,044 --> 00:05:09,924
+I'm sorry, Lance.
 
 157
-00:06:21,028 --> 00:06:22,180
-Okay, your turn.
+00:05:09,944 --> 00:05:10,844
+I can't defend that.
 
 158
-00:06:22,500 --> 00:06:24,569
-If you owned the team, would you keep Lance?
+00:05:10,864 --> 00:05:11,984
+Will he be back next year?
 
 159
-00:06:24,889 --> 00:06:25,721
-Be honest.
+00:05:12,004 --> 00:05:12,324
+Yes.
 
 160
-00:06:26,041 --> 00:06:27,449
-Let me know in the comments.
+00:05:12,344 --> 00:05:14,201
+He's already signed.
 
 161
-00:06:27,769 --> 00:06:30,308
-And tell me which driver I should roast next.
+00:05:15,121 --> 00:05:16,251
+Okay, your turn.
 
 162
-00:06:30,628 --> 00:06:35,193
-This is Paddock Ledger, an unofficial fan channel about F1 and money.
+00:05:16,271 --> 00:05:18,171
+If you owned the team, would you keep Lance?
 
 163
-00:06:35,513 --> 00:06:36,644
+00:05:18,191 --> 00:05:18,831
+Be honest.
+
+164
+00:05:18,851 --> 00:05:20,231
+Let me know in the comments.
+
+165
+00:05:20,251 --> 00:05:22,811
+And tell me which driver I should roast next.
+
+166
+00:05:22,831 --> 00:05:26,991
+This is Paddock Ledger, an unofficial fan channel about F1 and money.
+
+167
+00:05:27,011 --> 00:05:28,370
 Enjoy your dinner.
